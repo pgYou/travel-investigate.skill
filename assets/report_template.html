@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{目的地}}旅游调查</title>
+<style>
+  :root {
+    --primary: #d97b3f;
+    --primary-dark: #b85f2a;
+    --bg: #faf7f2;
+    --card-bg: #ffffff;
+    --text: #2c2620;
+    --text-light: #6b6258;
+    --border: #ece3d6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .layout { display: flex; min-height: 100vh; }
+  nav {
+    width: 220px;
+    flex-shrink: 0;
+    background: #fff;
+    border-right: 1px solid var(--border);
+    padding: 24px 16px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+  nav h3 { font-size: 13px; color: var(--text-light); text-transform: uppercase; margin: 0 0 12px; }
+  nav a { display: block; padding: 6px 8px; color: var(--text); text-decoration: none; font-size: 14px; border-radius: 6px; }
+  nav a:hover { background: var(--bg); color: var(--primary-dark); }
+  main { flex: 1; max-width: 880px; margin: 0 auto; padding: 40px 32px 100px; }
+  .hero {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+  }
+  .hero h1 { margin: 0 0 12px; font-size: 28px; }
+  .hero p { margin: 0; opacity: 0.95; font-size: 15px; }
+  h2 {
+    font-size: 22px;
+    margin-top: 48px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h3.region-title {
+    font-size: 19px;
+    margin-top: 36px;
+    background: #fff3e8;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+  }
+  h4 { font-size: 16px; color: var(--primary-dark); margin-top: 24px; }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 12px 0;
+  }
+  .card .title { font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+  .card img { max-width: 100%; border-radius: 8px; margin: 10px 0; display: block; }
+  .meta { font-size: 13px; color: var(--text-light); margin-top: 6px; }
+  .source {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--primary-dark);
+    background: #fff3e8;
+    padding: 2px 10px;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    background: #eef3ea;
+    color: #4c7a3a;
+    padding: 1px 8px;
+    border-radius: 999px;
+    margin-left: 6px;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  table th, table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  table th { background: #fff3e8; }
+  .callout {
+    background: #fef9ec;
+    border: 1px solid #f0dfa0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 14px;
+    margin: 16px 0;
+  }
+  footer { text-align: center; color: var(--text-light); font-size: 12px; margin-top: 60px; }
+  @media (max-width: 720px) {
+    nav { display: none; }
+    main { padding: 24px 16px 80px; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+  <nav>
+    <h3>目录导航</h3>
+    <!-- SECTION: NAV_LINKS 在此处按实际章节生成锚点链接，如 <a href="#region-xxx">🏙️ 分区名</a> -->
+    <a href="#summary">总结提前看</a>
+    <a href="#culture">文化背景速览</a>
+    <a href="#play">游玩内容篇</a>
+    <a href="#food">饮食篇</a>
+    <a href="#tips">避坑与实用信息</a>
+  </nav>
+  <main>
+    <div class="hero">
+      <h1>{{目的地}}旅游调查</h1>
+      <p><!-- SECTION: HERO_SUMMARY 一句话总结配比与结论，例如"一半人文历史，一半自然奇观，推荐游玩 X-X 天" --></p>
+    </div>
+
+    <h2 id="summary">📌 总结提前看</h2>
+    <div class="callout">
+      <!-- SECTION: SUMMARY 3-5句话给出是否值得去的结论、时间配比建议 -->
+    </div>
+
+    <h2 id="culture">🌍 文化背景速览</h2>
+    <!-- SECTION: CULTURE
+      按要点用 <p><strong>要点名</strong>：说明文字</p> 结构组织，例如：
+      <p><strong>宗教与世俗</strong>：说明...</p>
+    -->
+
+    <h2 id="play">🧭 游玩内容篇</h2>
+    <!-- SECTION: REGIONS 每个分区重复以下结构，复制本块并替换内容，锚点 id 需与左侧导航一致 -->
+    <h3 class="region-title" id="region-placeholder">🏙️ 分区名：一句话定位</h3>
+    <p><strong>城市特点</strong><br>说明文字</p>
+
+    <h4>核心景点</h4>
+    <div class="card">
+      <div class="title">🏖️ 景点名</div>
+      <p>景点简介与背景</p>
+      <div class="meta">开放时间 / 票价 / 最佳时段</div>
+      <img src="" alt="景点配图（无真实来源图片时删除本行）">
+      <a class="source" href="#" target="_blank">来源：笔记标题或来源名</a>
+    </div>
+
+    <h4>体验类玩法 <span class="tag">特色活动</span></h4>
+    <div class="card">
+      <div class="title">🎠 活动名</div>
+      <p>体验内容描述</p>
+      <div class="meta">费用区间 / 预约方式 / 注意事项</div>
+      <a class="source" href="#" target="_blank">来源：来源名</a>
+    </div>
+
+    <p><strong>游玩方式与时长</strong>：推荐 X-X 天，说明内容分配</p>
+    <p><strong>实用建议</strong>：交通接驳与注意事项</p>
+    <!-- SECTION: REGIONS END -->
+
+    <h2 id="food">🍽️ 饮食篇</h2>
+    <h4>正餐与经典主食</h4>
+    <!-- SECTION: FOOD_MAIN 每个菜品一个 .card，格式同景点卡片，区域限定需用 <span class="tag">仅XX地区</span> 标注 -->
+
+    <h4>街头小吃</h4>
+    <!-- SECTION: FOOD_STREET -->
+
+    <h4>灵魂甜品与特色饮品</h4>
+    <!-- SECTION: FOOD_DESSERT -->
+
+    <h4>饮食文化与实用避坑指南</h4>
+    <div class="callout">
+      <!-- SECTION: FOOD_TIPS 宗教禁忌、点餐礼仪、小费文化等 -->
+    </div>
+
+    <h2 id="tips">⚠️ 避坑与实用信息</h2>
+    <div class="callout">
+      <!-- SECTION: TIPS 季节性风险、签证货币等硬信息，注明信息获取时间 -->
+    </div>
+
+    <footer>
+      本文档由 AI 调研生成，信息截至生成时间，出行前请以官方最新信息为准。
+    </footer>
+  </main>
+</div>
+</body>
+</html>
