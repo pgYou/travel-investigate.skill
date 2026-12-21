@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-腾讯文档图片写入辅助脚本（travel-investigate skill 配套工具）
+腾讯文档图片写入辅助脚本（去哪玩儿 配套工具）
 
 来源：印尼旅游调查实战踩坑总结（2026-08）。
 用于将本地图片（常见于从小红书笔记下载、实际多为 WebP 伪装 .jpg 扩展名）
@@ -26,7 +26,7 @@ import time
 import urllib.request
 
 MCP_URL = "https://docs.qq.com/openapi/mcp"
-# Authorization token 从 ~/.bg-agent/config-with-app 配置读取，此处留空需自行填入
+# 仅供已有授权的集成使用，不在脚本中保存凭据。
 AUTH = ""
 FILE_URL = ""  # 目标腾讯文档 URL，如 https://docs.qq.com/doc/xxxxx
 

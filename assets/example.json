@@ -1,0 +1,508 @@
+{
+  "title": "杭州",
+  "subtitle": "全城玩法速查",
+  "edition": "城市样张   /   公开资料版",
+  "scope": "主城与近郊  ·  12 组去处  ·  估时供参考",
+  "research": "2026.12.21 整理  ·  未查小红书",
+  "verdict": "看水有湖、河、湿地和江岸，离开水边还有茶山、街巷与古城。",
+  "reason": "西湖看堤岸与远山，运河看船和老手艺，西溪看水道，钱塘江边则是城市夜景。逛街巷可以随时停下，手作、乘船和进馆会受场次、天气或开放日影响。",
+  "choices": [
+    {
+      "label": "看风景",
+      "text": "白堤是沿湖平视，雷峰塔能从高处看堤线，龙井一带是层层坡地茶园。"
+    },
+    {
+      "label": "带孩子",
+      "text": "桥西有手工体验，良渚能看玉器和遗址，湘湖边能看到古人的独木舟。"
+    },
+    {
+      "label": "遇上下雨",
+      "text": "扇博物馆、茶叶博物馆和良渚博物院都有室内展陈，各馆开放日可能不同。"
+    }
+  ],
+  "chapters": [
+    {
+      "name": "西湖与茶山",
+      "intro": "同一片湖，岸边、塔上和船上的视角各有不同。湖西山里还有石窟造像、茶园和展馆。",
+      "tip": "游船有不同航线，是否登岛和下船地点会影响耗时。山里茶园的采摘活动有季节限制。",
+      "items": [
+        {
+          "name": "断桥、白堤、孤山",
+          "kind": "湖岸散步",
+          "text": "白堤两侧都是水，从断桥望过去能看见孤山。平湖秋月一带视野开阔，孤山西泠印社里还有摩崖石刻和篆刻作品。",
+          "info": "三潭印月在湖中，登岛另计候船和往返时间。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "西湖北线",
+            "play": "沿堤看湖，进西泠印社看篆刻",
+            "duration": "2–3 小时"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-01.jpg",
+              "caption": "从宝石山望白堤",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "雷峰塔、苏堤",
+          "kind": "登高观景",
+          "text": "雷峰塔上可以辨认湖岸与堤线。苏堤上看到的则是近处的桥、树影和远山，同一片湖有两种尺度。",
+          "info": "沿堤走多远可以自己决定。登塔涉及另外的开放时段和票务。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "西湖南线",
+            "play": "登塔俯瞰，选一段长堤慢走",
+            "duration": "2–3 小时"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-02.jpg",
+              "caption": "远处的雷峰塔",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "飞来峰、灵隐寺",
+          "kind": "人文古迹",
+          "text": "飞来峰的造像分布在山崖与洞窟之间，有些藏在背光处。灵隐寺里则能看到层层殿宇和院落。",
+          "info": "灵隐飞来峰设有预约平台，入园以景区当日通知为准。",
+          "sources": [
+            {
+              "label": "信用杭州 · 灵隐飞来峰预约",
+              "url": "https://credit.hangzhou.gov.cn/col/col1229634862/art/2026/art_06ae9a789be74a728c4d3ab85495d57d.html"
+            },
+            {
+              "label": "China Atlas · 杭州旅行指南",
+              "url": "https://china-atlas.com/zh-cn/entries/hangzhou/"
+            }
+          ],
+          "overview": {
+            "area": "灵隐山麓",
+            "play": "找岩壁造像，逛古寺殿宇",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-03.jpg",
+              "caption": "飞来峰造像",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "龙井茶园、中国茶叶博物馆",
+          "kind": "喝茶看展",
+          "text": "龙井村山坡上的茶树一垄垄排开。中国茶叶博物馆有双峰、龙井两个馆区，展览涉及制茶工艺和饮茶习俗。",
+          "info": "茶室可能按杯或按人收费，采茶体验另有季节和场次限制。",
+          "sources": [
+            {
+              "label": "China Atlas · 杭州旅行指南",
+              "url": "https://china-atlas.com/zh-cn/entries/hangzhou/"
+            }
+          ],
+          "overview": {
+            "area": "龙井茶区",
+            "play": "看坡地茶园，进馆认茶",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-04.jpg",
+              "caption": "茶园采摘",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=13"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "老城与江河",
+      "intro": "桥西有手艺作坊，清河坊有老字号，城南藏着南宋遗迹，江边能看到现代杭州的天际线。",
+      "tip": "沿街店铺、手工体验和展馆的开放时间各不相同。灯光秀也有独立的演出安排。",
+      "items": [
+        {
+          "name": "拱宸桥、桥西直街",
+          "kind": "亲子手作",
+          "text": "拱宸桥下是往来的运河船，桥西直街有沿河小店。中国扇博物馆可以细看扇面与扇骨，手工艺活态展示馆还有动手机会。",
+          "info": "手作项目的年龄要求、费用和场次各不相同。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "桥西运河",
+            "play": "看运河船只，逛扇博物馆",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-05.jpg",
+              "caption": "俯瞰拱宸桥",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "河坊街、南宋御街、鼓楼",
+          "kind": "市井小吃",
+          "text": "河坊街的木门、招牌和临街铺面很有辨识度。这里既有传统老字号，也有文创店和小吃摊。鼓楼一带还能看到老城街巷的格局。",
+          "info": "只看建筑和进店逛吃，耗时差别很大。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            },
+            {
+              "label": "China Atlas · 杭州旅行指南",
+              "url": "https://china-atlas.com/zh-cn/entries/hangzhou/"
+            }
+          ],
+          "overview": {
+            "area": "清河坊",
+            "play": "认老字号，逛街吃小吃",
+            "duration": "1–2 小时"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-06.jpg",
+              "caption": "南宋御街一带",
+              "sources": [
+                {
+                  "label": "杭州英文网",
+                  "url": "https://www.ehangzhou.gov.cn/2020-04/09/c_242802.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "八卦田、南宋官窑博物馆",
+          "kind": "历史专题",
+          "text": "八卦田呈现的是农耕与田地格局。南宋官窑博物馆内保存了窑址，从烧窑的空间到成品瓷器，都与宫廷用瓷有关。",
+          "info": "田地是户外场景，官窑博物馆有室内展示。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "城南古迹",
+            "play": "看田地格局，进馆看瓷器",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-07.jpg",
+              "caption": "南宋官窑遗址",
+              "sources": [
+                {
+                  "label": "杭州英文网",
+                  "url": "https://www.ehangzhou.gov.cn/2023-04/06/c_284311.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "新城中轴线、钱塘江岸",
+          "kind": "夜景摄影",
+          "text": "从钱江新城的中轴线能看到楼群，江边则有开阔的水面和对岸的奥体场馆。天色渐暗时，玻璃外墙和江面都会映出灯光。",
+          "info": "日常夜景与定时灯光秀是两回事，场次以当日公告为准。",
+          "sources": [
+            {
+              "label": "China Atlas · 杭州旅行指南",
+              "url": "https://china-atlas.com/zh-cn/entries/hangzhou/"
+            }
+          ],
+          "overview": {
+            "area": "钱江新城",
+            "play": "傍晚拍楼群，沿江看夜色",
+            "duration": "1–2 小时"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-08.jpg",
+              "caption": "钱塘江两岸",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=25"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "湿地与近郊",
+      "intro": "西溪的水道曲折，湘湖的湖面开阔。良渚能看到古城的尺度，塘栖留有运河边的市镇风貌。",
+      "tip": "本页只列当地游玩耗时。近郊往返、景区接驳和候船所需的时间会随住宿地和客流变化。",
+      "items": [
+        {
+          "name": "西溪周家村、西溪梅墅",
+          "kind": "自然体验",
+          "text": "摇橹船更贴近小水道，电瓶船有多站停靠的线路。梅花季的西溪梅墅，能从岸边和水上看到两种不同的花景。",
+          "info": "往年照片仅作环境参考，花况、码头和航线会变。",
+          "sources": [
+            {
+              "label": "杭州市政府 · 西溪赏梅与游船",
+              "url": "https://eng.hangzhou.gov.cn/art/2023/3/6/art_811217_58875995.html"
+            }
+          ],
+          "overview": {
+            "area": "城西湿地",
+            "play": "坐摇橹船，花期沿水寻梅",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-09.jpg",
+              "caption": "西溪水道",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "良渚博物院、古城遗址公园",
+          "kind": "考古研学",
+          "text": "良渚博物院展示出土玉器和考古线索，能近看器物纹样。古城遗址公园的看点是夯土遗迹、地形和城市格局。",
+          "info": "馆和园是两个地点，开放安排、预约和交通各自独立。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            },
+            {
+              "label": "China Atlas · 杭州旅行指南",
+              "url": "https://china-atlas.com/zh-cn/entries/hangzhou/"
+            }
+          ],
+          "overview": {
+            "area": "余杭良渚",
+            "play": "看玉器和古城遗迹",
+            "duration": "半天至一天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-10.jpg",
+              "caption": "良渚遗址公园",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "跨湖桥遗址博物馆、湘湖",
+          "kind": "亲子散步",
+          "text": "跨湖桥遗址博物馆里能看到古人使用的独木舟。湘湖边有适合散步的贺公堤，也有从水面看湖岸的游船。",
+          "info": "展馆有开放日，湖上泛舟受天气和班次影响。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "萧山湘湖",
+            "play": "看独木舟，走贺公堤或泛舟",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-11.jpg",
+              "caption": "湘湖岸线",
+              "sources": [
+                {
+                  "label": "杭州英文网",
+                  "url": "https://www.ehangzhou.gov.cn/2018-06/14/c_271615.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "广济桥、乾隆御碑",
+          "kind": "古镇小吃",
+          "text": "广济桥跨过运河，桥边能看到沿水而建的屋舍。乾隆御碑、糕点铺和时令枇杷，分别对应古镇的历史与日常。",
+          "info": "拱宸桥周边多工艺展馆，塘栖一带则以古镇街市为主。",
+          "sources": [
+            {
+              "label": "杭州文旅 · 文化旅游精品线路",
+              "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+            }
+          ],
+          "overview": {
+            "area": "临平塘栖",
+            "play": "逛水乡古镇，尝当地糕点",
+            "duration": "半天"
+          },
+          "photos": [
+            {
+              "file": "example-photos/hz-12.jpg",
+              "caption": "塘栖广济桥",
+              "sources": [
+                {
+                  "label": "杭州网",
+                  "url": "https://www.ehangzhou.gov.cn/2024-06/21/c_289982.htm"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "杭帮菜的五种滋味",
+      "intro": "从清鲜的茶香到浓厚的酱汁，下面列出五道常见杭帮菜的口感和分量差异。",
+      "items": [
+        {
+          "name": "龙井虾仁",
+          "kind": "清鲜 · 茶香",
+          "text": "龙井茶叶与虾仁同炒。白嫩的虾肉之间夹着绿色茶叶，清鲜里带一点茶香。",
+          "info": "不同店家使用的茶叶和虾仁规格会影响口味与价格。",
+          "sources": [
+            {
+              "label": "教育部网站 · 杭州特色美食简介",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2019n/2019_zt28/2019_zt28_ssfw/2019_zt28_sszn/201910/P020191014410281546053.pdf"
+            }
+          ],
+          "photos": [
+            {
+              "file": "example-photos/hz-13.jpg",
+              "caption": "龙井虾仁",
+              "sources": [
+                {
+                  "label": "杭州文旅",
+                  "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=22"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "东坡肉",
+          "kind": "浓味 · 软糯",
+          "text": "大块红烧肉炖得软酥，肥瘦相间，酱汁浓厚。切块大小和肥肉比例各家不同。",
+          "info": "有的店按块卖，有的按份卖。",
+          "sources": [
+            {
+              "label": "教育部网站 · 杭州特色美食简介",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2019n/2019_zt28/2019_zt28_ssfw/2019_zt28_sszn/201910/P020191014410281546053.pdf"
+            }
+          ],
+          "photos": [
+            {
+              "file": "example-photos/hz-14.jpg",
+              "caption": "东坡肉",
+              "sources": [
+                {
+                  "label": "杭州英文网",
+                  "url": "https://www.ehangzhou.gov.cn/2018-06/14/c_271739.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "笋干老鸭煲",
+          "kind": "砂锅 · 适合分食",
+          "text": "老鸭、笋干和火腿一起慢炖，汤味厚，笋干吸足了汤汁。",
+          "info": "常以砂锅盛装，实际分量和是否有小份因店而异。",
+          "sources": [
+            {
+              "label": "教育部网站 · 杭州特色美食简介",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2019n/2019_zt28/2019_zt28_ssfw/2019_zt28_sszn/201910/P020191014410281546053.pdf"
+            }
+          ]
+        },
+        {
+          "name": "叫化童鸡",
+          "kind": "荷叶香 · 整鸡",
+          "text": "传统做法用荷叶包鸡，再裹泥煨烤。鸡肉酥软，带着荷叶的香气，表皮不像炸鸡那样酥脆。",
+          "info": "有些店整只供应，是否需要预留看店家安排。",
+          "sources": [
+            {
+              "label": "教育部网站 · 杭州特色美食简介",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2019n/2019_zt28/2019_zt28_ssfw/2019_zt28_sszn/201910/P020191014410281546053.pdf"
+            }
+          ]
+        },
+        {
+          "name": "西湖醋鱼",
+          "kind": "醋香 · 整鱼",
+          "text": "传统做法以草鱼配芡汁。醋香突出，酱汁裹在鱼身上，鱼刺和酸甜度都会影响口感。",
+          "info": "不同店家可能按份或按重量计价。",
+          "sources": [
+            {
+              "label": "教育部网站 · 杭州特色美食简介",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2019n/2019_zt28/2019_zt28_ssfw/2019_zt28_sszn/201910/P020191014410281546053.pdf"
+            }
+          ],
+          "photos": [
+            {
+              "file": "example-photos/hz-17.jpg",
+              "caption": "西湖醋鱼",
+              "sources": [
+                {
+                  "label": "VisitHangzhou",
+                  "url": "https://www.ehangzhou.gov.cn/2026-02/24/c_297005.htm"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

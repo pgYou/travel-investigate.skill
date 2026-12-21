@@ -1,0 +1,6 @@
+interface:
+  display_name: "去哪玩儿"
+  short_description: "旅行不必被计划表束缚。帮你搜集当地玩法和实景图，不替你做决定，也不排行程"
+  default_prompt: "用 $where-to-go 帮我查查周末有哪些玩法。先说明技能范围，和我确认地点、调研渠道、文档格式和位置，等我确认后再查。"
+  icon_small: "./assets/cover.png"
+  icon_large: "./assets/cover.png"
