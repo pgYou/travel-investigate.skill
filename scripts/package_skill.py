@@ -24,13 +24,13 @@ FILES = [
 
 
 def package(output: Path) -> None:
-    photos = sorted((ROOT / "assets/example-photos").glob("*.jpg"))
+    photos = sorted((ROOT / "assets").glob("hz-*.jpg"))
     files = FILES + [p.relative_to(ROOT) for p in photos]
     missing = [str(path) for path in files if not (ROOT / path).is_file()]
     if missing:
         raise SystemExit("Required Skill files are missing: " + ", ".join(missing))
     if not photos:
-        raise SystemExit("No sample photos found in assets/example-photos")
+        raise SystemExit("No sample photos found in assets")
 
     output.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(output, "w", compression=ZIP_DEFLATED, compresslevel=9) as archive:

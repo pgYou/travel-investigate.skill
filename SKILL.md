@@ -5,7 +5,7 @@ display_name_en: Where to Go
 description: 去哪玩儿。旅行不必被计划表束缚。帮你搜集一座城能看什么、玩什么、吃什么，不替你做决定，也不安排具体行程。适合“厦门有什么好玩的”“周末周边有什么选择”“对比几个地方”“帮我搜小红书做旅行功课”。先确认范围、渠道、格式与去向，再查小红书和点点等获准渠道，交付带实景图、出处、全城速查表和总结的 PDF、在线文档或 HTML。
 description_zh: 搜集当地能看、能玩、能吃的去处，附实景图和出处。先确认调查范围、渠道与交付方式，不替你做选择或安排路线。
 description_en: Explore sights, activities, and local food with photos and sources. Confirm scope, research channels, and delivery format first. No rankings or fixed itineraries.
-version: 1.0.0
+version: 1.0.1
 author: pgYou
 examples_zh:
   - "杭州有哪些值得了解的玩法？先给我全城速查，再按片区看看实景图和出处。"
