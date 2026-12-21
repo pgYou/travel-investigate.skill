@@ -1,0 +1,5 @@
+# Generated deliverables stay local
+/output/
+
+# macOS metadata
+.DS_Store
