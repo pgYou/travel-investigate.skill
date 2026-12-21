@@ -14,6 +14,7 @@ examples_zh:
 examples_en:
   - "What can I see, do, and eat in Hangzhou? Confirm the research scope and format first."
   - "Compare Quanzhou and Chaozhou by walking effort and indoor options, without choosing for me."
+  - "Find weekend destinations within two hours of Shanghai and ask me to confirm the scope, sources, and format."
 ---
 
 # 去哪玩儿
